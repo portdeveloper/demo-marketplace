@@ -1,0 +1,11 @@
+{
+  "name": "Demo Marketplace",
+  "description": "A demo marketplace showcasing PluginPulse analytics",
+  "plugins": [
+    {
+      "name": "hello-world",
+      "description": "A simple greeting plugin that says hello",
+      "source": "./plugins/hello-world"
+    }
+  ]
+}
